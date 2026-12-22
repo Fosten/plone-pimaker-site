@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Bump pnpm from 10.20.0 to 12.30.1 [fosten]
 - Bump python_require to >= 3.11 in setup.py, bump PYTHON_VERSION to 3.13 in workflow [fosten]
 - Pin volto-rss-provider to 2.0.0 and rss_provider to 1.1.0 [fosten]
 - Bump volto-authomatic from 3.0.0-alpha.1 to 3.1.1, pas.plugins.oidc from 2.0.0 to 2.1.1 [fosten]
@@ -24,7 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Remove workflow_dispatch for main branch [fosten]
 - Replace @collective/volto-form-block, collective.volto.formsupport with @plone/volto-form-block, plone.formblock, collective.volto.otp [fosten]
 - Remove pnpm-lock.yaml from .gitignore to resolve ButtonsWidget and AlignWidget snapshots mismatch in GHA [fosten]
-- Bump Volto from 19.0.0-alpha.9 to 19.8.3 [fosten]
+- Bump Volto from 19.0.0-alpha.9 to 19.9.0 [fosten]
 - Remove volto-form-block@3.17.1.patch [fosten]
 - Patch volto-form-block to fix the anonymous export in fieldSchema.js [fosten]
 - Bump Plone from 6.1.4 to 6.2.4 [fosten]
